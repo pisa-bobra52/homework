@@ -1,0 +1,29 @@
+class Monster:
+    def __init__(self, name, power, hp):
+        self.name = name
+        self.power = power
+        self.hp = hp
+
+    def show_info(self):
+        print(f"___статус___")
+        print(f"имя: {self.name}")
+        print(f"Здоровье: {self.hp}")
+        print(f"Сила: {self.power}")
+        print(f"_____________")
+
+
+
+    def mutate(self):
+        self.power += 5
+        print(f"{self.name} мутирует! Сила увеличена!")
+
+    def rest(self):
+        self.hp += 10
+        print(f"{self.name} отдыхает! здоровье восстановлено на 10!")
+
+        m1 = Monster("Люкан", 15, 90)
+        m1.show_info()
+        m1.mutate()
+        m1.show_info()
+        m1.rest()
+        m1.show_info()
